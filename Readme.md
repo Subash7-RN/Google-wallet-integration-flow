@@ -320,3 +320,9 @@ export default function App() {
 - Until you request and receive publishing access, passes will display `[TEST ONLY]`.
 - To view in web `https://pay.google.com/gp/v/save/<token>`
 
+
+
+## Keywords
+
+Google Wallet API, Google Wallet Event Ticket Integration, React Native Google Wallet, Save to Google Wallet, Google Wallet JWT, Google Wallet Passes, Google Wallet API Node.js, Google Wallet Event Ticket Object, Google Wallet Event Ticket Class, React Native Wallet Integration, Google Wallet Android Integration, Google Wallet Pass Generator, Google Wallet REST API, Wallet Object Issuer API, Add to Google Wallet Button
+
